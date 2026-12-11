@@ -1,0 +1,6 @@
+# Server runtime (pinned to tested version)
+libretranslate==1.10.0
+
+# Decoupled black-box test runner dependencies
+pytest>=9.0.0
+requests>=2.31.0

@@ -1,0 +1,15 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local LibreTranslate models, cache, and SQLite state
+.lt_data/
+db/
+*.db
+*.sqlite*
+
+# Environment overrides & secrets
+.env
+.env.*
