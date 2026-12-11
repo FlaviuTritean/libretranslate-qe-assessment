@@ -109,22 +109,26 @@ First telemetry and logs to inspect, in order:
 
 ### 5. Execution Proof
 
-Command executed against the running local LibreTranslate instance (`http://127.0.0.1:5000`):
+Command executed against the running local LibreTranslate instance (http://127.0.0.1:5000):
 
-```powershell
-Set-Location "C:\Users\ftritean\.gemini\antigravity\scratch\libretranslate-qe-assessment"
+``powershell
+Set-Location "C:\Users\ftritean\source\repos\libretranslate-qe-assessment"
 $env:LIBRETRANSLATE_URL = "http://127.0.0.1:5000"
 $env:LIBRETRANSLATE_CHAR_LIMIT = "500"
 .\.venv\Scripts\pytest.exe -v
-```
+``
+
+Saved execution logs:
+- Test runner output: [logs/pytest-execution.log](logs/pytest-execution.log)
+- LibreTranslate server log: [logs/libretranslate-server.log](logs/libretranslate-server.log)
 
 Terminal output:
 
-```text
+``text
 ============================= test session starts =============================
-platform win32 -- Python 3.14.3, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\ftritean\.gemini\antigravity\scratch\libretranslate-qe-assessment\.venv\Scripts\python.exe
+platform win32 -- Python 3.14.3, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\ftritean\source\repos\libretranslate-qe-assessment\.venv\Scripts\python.exe
 cachedir: .pytest_cache
-rootdir: C:\Users\ftritean\.gemini\antigravity\scratch\libretranslate-qe-assessment
+rootdir: C:\Users\ftritean\source\repos\libretranslate-qe-assessment
 configfile: pytest.ini
 testpaths: tests
 collecting ... collected 12 items
@@ -144,9 +148,9 @@ tests/test_translate_contract.py::test_translate_char_limit_boundary PASSED [100
 
 ============================== warnings summary ===============================
 .venv\Lib\site-packages\requests\__init__.py:109
-  C:\Users\ftritean\.gemini\antigravity\scratch\libretranslate-qe-assessment\.venv\Lib\site-packages\requests\__init__.py:109: RequestsDependencyWarning: urllib3 (2.8.0) or chardet (7.7.0)/charset_normalizer (3.5.3) doesn't match a supported version!
+  C:\Users\ftritean\source\repos\libretranslate-qe-assessment\.venv\Lib\site-packages\requests\__init__.py:109: RequestsDependencyWarning: urllib3 (2.8.0) or chardet (7.7.0)/charset_normalizer (3.5.3) doesn't match a supported version!
     warnings.warn(
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-======================== 12 passed, 1 warning in 1.77s ========================
-```
+======================== 12 passed, 1 warning in 1.80s ========================
+``
