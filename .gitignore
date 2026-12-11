@@ -13,3 +13,6 @@ db/
 # Environment overrides & secrets
 .env
 .env.*
+
+# Visual Studio IDE state
+.vs/
